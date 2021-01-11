@@ -11,10 +11,21 @@ firebase init
 // Para deployar
 firebase deploy
 
-// Para levantar local
-firebase serve
+// Instalar express y cors
+npm install express cors
 
-// Para tener el compilador de TS escuchando cambios
-tsc --watch
+// Instalar el tipado como dependecia solo de desarrollo
+npm install @types/express --save-dev
+npm install @types/cors --save-dev
 ```
 
+## Desarrollando
+```
+// Para tener el compilador de TS escuchando cambios
+cd fuctions
+tsc --watch
+
+// Para levantar el proyecto
+// Para levantar local
+firebase serve
+```
